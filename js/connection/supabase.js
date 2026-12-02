@@ -3,8 +3,8 @@ import { createClient } from '@supabase/supabase-js';
 // =============================================================
 // ⚙️  KONFIGURASI — ganti dengan nilai dari project Supabase Anda
 // =============================================================
-const SUPABASE_URL = 'https://peioeegprcqppsrhuyhy.supabase.co';
-const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBlaW9lZWdwcmNxcHBzcmh1eWh5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE4NDI1NDUsImV4cCI6MjA4NzQxODU0NX0.K7ANXL3asjV_bmvas2loc7AmWrZbnLFh1oy4wCVIEDo';
+const SUPABASE_URL = '';
+const SUPABASE_ANON = '';
 // =============================================================
 
 /**
